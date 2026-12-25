@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/528464a6-ed59-4356-a353-7519a5a722b2
+
 # NotchForge
 
 Lauflicht, Fensterübersicht und Systemwerte unter der Notch des MacBook.
