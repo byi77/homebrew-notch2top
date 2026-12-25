@@ -2,6 +2,11 @@
 
 Lauflicht, Fensterübersicht und Systemwerte unter der Notch des MacBook.
 
+[![Lauflicht, Leiste an der Notch und Fenstervorschau über dem Dock](vorschau.gif)](https://github.com/byi77/homebrew-notchforge/releases/download/v2.3.30/NotchForge-Video.mp4)
+
+[Ganzes Video laden](https://github.com/byi77/homebrew-notchforge/releases/download/v2.3.30/NotchForge-Video.mp4): alle Funktionen in 2:18 Minuten, ohne Ton, Texte auf Deutsch und Englisch (14 MB).
+*Download the full video: every feature in 2:18 minutes, silent, captions in German and English.*
+
 ```sh
 brew install --cask byi77/notchforge/notchforge
 ```
