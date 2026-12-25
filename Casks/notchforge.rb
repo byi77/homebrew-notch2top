@@ -1,6 +1,6 @@
 cask "notchforge" do
-  version "2.3.30"
-  sha256 "bb144f2244eb334b8379cb13591738ce44ea17363eef421c1d804ee9a914ca33"
+  version "2.3.33"
+  sha256 "5cf63bda076b79934d3d5294b68922d0dbdf77cc0b36152e5e60f78e105912b2"
 
   url "https://github.com/byi77/homebrew-notchforge/releases/download/v#{version}/NotchForge-#{version}.dmg"
   name "NotchForge"
