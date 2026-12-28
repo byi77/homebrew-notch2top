@@ -1,14 +1,9 @@
-https://github.com/user-attachments/assets/528464a6-ed59-4356-a353-7519a5a722b2
-
 # Notch2Top
 
 Lauflicht, Fensterübersicht und Systemwerte unter der Notch des MacBook.
 
-Bis Version 2.3.33 hieß die App NotchForge. Das Video zeigt noch den alten Namen.
-*Called NotchForge up to version 2.3.33. The video still shows the old name.*
-
-[Ganzes Video laden](https://github.com/byi77/homebrew-notch2top/releases/download/v2.3.33/Notch2Top-Video.mp4): alle Funktionen in 2:18 Minuten, ohne Ton, Texte auf Deutsch und Englisch (14 MB).
-*Download the full video: every feature in 2:18 minutes, silent, captions in German and English.*
+[Ganzes Video laden](https://github.com/byi77/homebrew-notch2top/releases/download/v2.3.44/Notch2Top-Video.mp4): alle Funktionen in 3 Minuten, mit Musik, Texte auf Deutsch und Englisch (24 MB).
+*Download the full video: every feature in 3 minutes, with music, captions in German and English.*
 
 ```sh
 brew install --cask byi77/notch2top/notch2top
