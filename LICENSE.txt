@@ -1,13 +1,13 @@
-NotchForge
+Notch2Top
 Copyright (c) 2026 byi77. Alle Rechte vorbehalten. / All rights reserved.
 
 DEUTSCH
 
-Du darfst NotchForge kostenlos herunterladen, installieren und benutzen,
+Du darfst Notch2Top kostenlos herunterladen, installieren und benutzen,
 privat und beruflich. Weitergeben, anderswo anbieten, verkaufen, verändern
 oder unter anderem Namen veröffentlichen darfst du die App nur mit
 schriftlicher Erlaubnis. Der Link auf die offizielle Seite ist immer erlaubt:
-https://github.com/byi77/homebrew-notchforge
+https://github.com/byi77/homebrew-notch2top
 
 Die App wird kostenlos und ohne Zusage bestimmter Eigenschaften
 bereitgestellt. Gesetzliche Ansprüche, die sich nicht ausschließen lassen,
@@ -15,10 +15,10 @@ bleiben unberührt.
 
 ENGLISH
 
-You may download, install and use NotchForge free of charge, privately and at
+You may download, install and use Notch2Top free of charge, privately and at
 work. Redistributing, rehosting, selling, modifying or publishing the app
 under another name requires written permission. Linking to the official page
-is always allowed: https://github.com/byi77/homebrew-notchforge
+is always allowed: https://github.com/byi77/homebrew-notch2top
 
 The app is provided free of charge, "as is" and without warranty of any kind,
 to the extent permitted by law.
@@ -30,12 +30,12 @@ third-party components.
 
 MARKEN / TRADEMARKS
 
-NotchForge ist ein unabhängiges Projekt und steht in keiner Verbindung zu
+Notch2Top ist ein unabhängiges Projekt und steht in keiner Verbindung zu
 Apple. Apple, Mac, MacBook, MacBook Air, MacBook Pro, macOS, iPhone, Apple
 Watch, AirDrop und Apple Music sind Marken der Apple Inc. Andere Namen gehören
 ihren jeweiligen Inhabern.
 
-NotchForge is an independent project and is not affiliated with, sponsored or
+Notch2Top is an independent project and is not affiliated with, sponsored or
 endorsed by Apple Inc. Apple, Mac, MacBook, MacBook Air, MacBook Pro, macOS,
 iPhone, Apple Watch, AirDrop and Apple Music are trademarks of Apple Inc.
 Other names belong to their respective owners.
